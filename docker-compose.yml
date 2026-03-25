@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  weather-app:
+    build: .
+    container_name: weather-etl-run
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
